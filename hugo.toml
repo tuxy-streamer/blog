@@ -8,6 +8,11 @@ buildDrafts = false
 buildFuture = false
 buildExpired = false
 
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 page = ["HTML"]
@@ -95,3 +100,9 @@ identifier = "Me"
 name = "Me"
 url = "/me/"
 weight = 70
+
+[[menu.main]]
+identifier = "Certificates"
+name = "Certificates"
+url = "/certificates/"
+weight = 80
