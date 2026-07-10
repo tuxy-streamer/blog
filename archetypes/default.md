@@ -5,4 +5,6 @@ date: "{{ .Date }}"
 categories: []
 tags: []
 draft: true
+params:
+  math: true
 ---
