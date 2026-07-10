@@ -20,6 +20,8 @@ Animated moving Point:
 
 ## Stateful (Object Oriented Programming)
 
+Repository Link: [Stateful](https://github.com/tuxy-streamer/termengine/tree/stateful)
+
 Your typical code where variables can be updated (mutable) and state can be modified by
 any function.
 
@@ -287,6 +289,8 @@ def main() -> None:
 
 ## Stateless (Functional Programming)
 
+Repository Link- [Stateless](https://github.com/tuxy-streamer/termengine)
+
 Variables can not be updated (immutable) and state can not be modified by any function (hence pure functions).
 
 We already have the rendering engine, a few modifications will make it
@@ -463,8 +467,6 @@ def main() -> None:
         _ = sys.stdout.write("\033[?25h\n")
         _ = sys.stdout.flush()
 ```
-
-## Repository Links
 
 ## Continue at Your Own Risk (Pure Mathematics)
 
@@ -789,3 +791,8 @@ The funtion flow:
 
 The whole calculation in one shot:
 ![Whole Calculation](../../images/mathematics/rendering-engine-whole-calculation.png)
+
+## Repository Links
+
+- [Stateful](https://github.com/tuxy-streamer/termengine/tree/stateful)
+- [Stateless](https://github.com/tuxy-streamer/termengine)
