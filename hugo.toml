@@ -1,5 +1,5 @@
 baseURL = "https://tuxy-streamer.github.io/blog/"
-languageCode = "en-us"
+local = "en-us"
 title = "Tuxy's Blog"
 theme = "PaperMod"
 timeZone = "Asia/Kolkata"
@@ -13,15 +13,15 @@ buildExpired = false
 [markup.goldmark.renderer]
 unsafe = true
 
-[markup.goldmark.extensions]
-[markup.goldmark.extensions.passthrough]
-enable = true
+[params.assets]
+disableHLJS = true
 
-[markup.goldmark.extensions.passthrough.delimiters]
-block = [['\[', '\]'], ["$$", "$$"]]
-inline = [['\(', '\)']]
+[markup.highlight]
+codeFences = true
+guessSyntax = false
+noClasses = false
+style = "modus-operandi"
 
-[outputs]
 home = ["HTML", "RSS", "JSON"]
 page = ["HTML"]
 section = ["HTML", "RSS"]
@@ -64,6 +64,9 @@ code = """
         async>
 </script>
 """
+
+defaultTheme = 'auto'
+disableThemeToggle = false
 
 [pagination]
 pagerSize = 10
@@ -115,3 +118,7 @@ identifier = "Certificates"
 name = "Certificates"
 url = "/certificates/"
 weight = 80
+
+[security]
+allowContent = ['^text/(html|org|markdown)$']
+enableInlineShortcodes = false
