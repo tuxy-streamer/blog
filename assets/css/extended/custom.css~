@@ -1,0 +1,36 @@
+/* =================================
+   LIGHT MODE — MODUS OPERANDI
+   ================================= */
+
+:root {
+    --code-bg: #ffffff;
+}
+
+/* =================================
+   DARK MODE — MODUS VIVENDI
+   ================================= */
+
+.dark {
+    --code-bg: #000000;
+}
+
+/* =================================
+   CHROMA CODE BLOCKS
+   ================================= */
+
+.chroma {
+    background-color: #ffffff !important;
+    color: #000000;
+}
+
+.dark .chroma {
+    background-color: #000000 !important;
+    color: #ffffff;
+}
+
+/* Remove PaperMod's default dark code background */
+.post-content pre,
+.post-content .highlight pre,
+.post-content .highlight {
+    background-color: var(--code-bg) !important;
+}
