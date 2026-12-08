@@ -1,13 +1,12 @@
----
-title: "About Me"
-description: "Learn more about the author and the purpose of this blog."
----
+#+title: About Me
+#+subtitle: Personal Information
+#+description: Learn more about the author and the purpose of this blog.
 
 Hello! I’m **tuxy**, the creator and writer behind this blog.
 Welcome to my knowledge base, where I delve into a variety of topics,
 with a primary focus on technology and my personal interests.
 
-### My Background
+* My Background
 
 - Interested in learning new things.
 - Have been pursuing things that I don't like.
@@ -15,10 +14,12 @@ with a primary focus on technology and my personal interests.
 - Like to play retro console games.
 - I hate tomatoes and oranges.
 
-> You can not flex in front of a veteran programmer
-> who is programming html for/since 10+ years.
+#+begin_quote
+You can not flex in front of a veteran programmer
+who is programming html for/since 10+ years.
+#+end_quote
 
-### What You’ll Find Here
+* What You’ll Find Here
 
 This blog serves as a comprehensive resource where you can explore:
 
@@ -33,20 +34,24 @@ This blog serves as a comprehensive resource where you can explore:
 This blog is a reflection of my diverse interests and experiences,
 aiming to provide valuable content and foster a connection with like minded readers.
 
-> Thank you for visiting!
-> I hope you find the content here both informative and inspiring.
+#+begin_quote
+Thank you for visiting!
+
+I hope you find the content here both informative and inspiring.
+#+end_quote
 
 Feel free to explore and connect with me through the links below.
 
----
+-----
 
-### Contact Me
+* Contact Me
 
-- Check out my [GitHub Profile](https://www.github.com/tuxy-streamer)
-  for more on my projects and contributions.
-- Contact me via [Email](mailto:subham020304@gmail.com)
-  for inquiries, collaborations, or just to say hello.
-- Subscribe to this blog's [rss feeds](https://tuxy-streamer.github.io/blog/index.xml)
-  for updates on the latest blogs. (Copy this link and add it to your rss feed reader.)
+- Check out my [[https:https://www.github.com/tuxy-streamer][GitHub profile]] for more on my projects and contributions.
+- Contact me via [[mailto:mailto:subham020304@gmail.com][email]] for inquiries, collaborations, or just to say hello.
+- Subscribe to this blog's [[https:https://tuxy-streamer.github.io/blog/index.xml][rss feed]] for updates on the latest blogs.
+  (Copy this link and add it to your rss feed reader.)
 
-  > And by rss I don't mean the one which is celebrating it's 100 year anniversary.
+#+begin_quote
+And by rss I don't mean the one which is celebrating it's 100 year anniversary.
+#+end_quote
+

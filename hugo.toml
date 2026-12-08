@@ -8,10 +8,7 @@ buildDrafts = false
 buildFuture = false
 buildExpired = false
 
-[markup]
-[markup.goldmark]
-[markup.goldmark.renderer]
-unsafe = true
+uglyURLs = true
 
 [params.assets]
 disableHLJS = true
@@ -22,6 +19,7 @@ guessSyntax = false
 noClasses = false
 style = "modus-operandi"
 
+[outputs]
 home = ["HTML", "RSS", "JSON"]
 page = ["HTML"]
 section = ["HTML", "RSS"]
@@ -63,9 +61,6 @@ code = """
         async>
 </script>
 """
-
-defaultTheme = 'auto'
-disableThemeToggle = false
 
 [pagination]
 pagerSize = 10
